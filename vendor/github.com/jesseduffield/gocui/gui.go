@@ -929,7 +929,7 @@ func calcScrollbarRune(
 	showScrollbar bool, scrollbarStart int, scrollbarEnd int, position int, runeV rune,
 ) rune {
 	if showScrollbar && (position >= scrollbarStart && position <= scrollbarEnd) {
-		return '▐'
+		return '┃'
 	} else {
 		return runeV
 	}
